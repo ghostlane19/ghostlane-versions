@@ -1,1 +1,14 @@
-{"gl_lowriderswitch": {"version": "1.2.2", "notes": "Num 8 / Num 2 lift the front / rear axle (hop: hold Num + and press 8 / 2), real lowrider pump sounds (front and rear pumps sound different), landing sounds, Num 0 lets the car down to its normal height, new rims at any tuning shop keep the hydraulics level."}, "gl_lowrideraudio": {"version": "1.1.0", "notes": "Beat sync: Lowrider Switch dances to the music in your car."}, "gl_carculture": {"version": "1.0.0", "notes": ""}}
+{
+  "gl_lowriderswitch": {
+    "version": "1.2.2",
+    "notes": "Num 8 / Num 2 lift the front / rear axle (hop: hold Num + and press 8 / 2), real lowrider pump sounds (front and rear pumps sound different), landing sounds, Num 0 lets the car down to its normal height, new rims at any tuning shop keep the hydraulics level."
+  },
+  "gl_lowrideraudio": {
+    "version": "1.2.0",
+    "notes": "Subwoofer as its own 3D sound source with trunk rattle (heard outside), build your own install (boxes, woofers, boards, rear deck mid / high panels), boombox, much louder (volume 50 = old 100), SUBWOOFER knob 0 % = sub off. config.lua has new settings: replace it or copy the new parts into yours."
+  },
+  "gl_carculture": {
+    "version": "1.0.0",
+    "notes": ""
+  }
+}
