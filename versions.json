@@ -1,7 +1,7 @@
 {
   "gl_lowriderswitch": {
-    "version": "1.2.2",
-    "notes": "Num 8 / Num 2 lift the front / rear axle (hop: hold Num + and press 8 / 2), real lowrider pump sounds (front and rear pumps sound different), landing sounds, Num 0 lets the car down to its normal height, new rims at any tuning shop keep the hydraulics level."
+    "version": "1.3.0",
+    "notes": "Workshop with parts as items (pumps, dumps, cylinders, batteries, reinforced frame), air ride with body drop for minitrucks and vans, battery and wear, switch box in hand with a cable, props in the trunk, dance recorder, stance presets, sparks, laptop keys, controller and mouse support, hop contest judge, police ride height check, catalog and black market, NPC lowriders, /lrstune and /lrsadmin, exports. Your old config.lua keeps working (new features are off), all texts in locales/en.lua."
   },
   "gl_lowrideraudio": {
     "version": "1.2.0",
