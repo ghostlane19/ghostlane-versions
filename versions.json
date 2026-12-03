@@ -4,8 +4,8 @@
     "notes": "Workshop with parts as items (pumps, dumps, cylinders, batteries, reinforced frame), air ride with body drop for minitrucks and vans, battery and wear, switch box in hand with a cable, props in the trunk, dance recorder, stance presets, sparks, laptop keys, controller and mouse support, hop contest judge, police ride height check, catalog and black market, NPC lowriders, /lrstune and /lrsadmin, exports. Your old config.lua keeps working (new features are off), all texts in locales/en.lua."
   },
   "gl_lowrideraudio": {
-    "version": "1.2.0",
-    "notes": "Subwoofer as its own 3D sound source with trunk rattle (heard outside), build your own install (boxes, woofers, boards, rear deck mid / high panels), boombox, much louder (volume 50 = old 100), SUBWOOFER knob 0 % = sub off. config.lua has new settings: replace it or copy the new parts into yours."
+    "version": "1.3.0",
+    "notes": "Show installs as presets (panel button PRESET): woofer walls, amp walls and amp floors with capacitor and neon that fit into the trunk of every car, boards in the car colour, neon steady / pulsing / off. Painted boards, amps, capacitor and neon tubes for your own build, up to 24 parts per car. Reverb only for the people outside. config.lua has new settings: replace it or copy the new parts into yours."
   },
   "gl_carculture": {
     "version": "1.0.0",
